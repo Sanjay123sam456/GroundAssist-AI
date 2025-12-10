@@ -1,0 +1,5 @@
+store_id,product_name,size,in_stock
+1,"Hot Cocoa","NA",True
+1,"Sneakers",10,False
+2,"Hot Cocoa","NA",True
+2,"Sneakers",9,True
